@@ -200,6 +200,14 @@
       "id": "c20b89d4-1e17-405d-9d04-c7bbcaf43871",
       "createdAt": "2026-10-01T17:53:32.001Z",
       "updatedAt": "2026-10-01T17:53:32.001Z"
+    },
+    {
+      "name": "Halloweenpynt",
+      "location": "Skur - sidste rum - pottehylden",
+      "category": "Andet",
+      "id": "20e1d2ea-8561-4d01-9884-5bceed22c051",
+      "createdAt": "2026-11-01T08:21:11.758Z",
+      "updatedAt": "2026-11-01T08:21:11.758Z"
     }
   ]
 }
