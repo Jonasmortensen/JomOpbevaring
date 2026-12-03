@@ -216,6 +216,14 @@
       "id": "f337c14f-73e9-4ce3-af77-ae0ab733750f",
       "createdAt": "2026-12-03T10:05:52.420Z",
       "updatedAt": "2026-12-03T10:05:52.420Z"
+    },
+    {
+      "name": "Vinduespudsegrej",
+      "location": "Værksted - Kommode - skuffe 3",
+      "category": "Rengøring",
+      "id": "2f9e5049-ebf0-4d6d-9151-98459139dfd2",
+      "createdAt": "2026-12-03T10:07:49.294Z",
+      "updatedAt": "2026-12-03T10:07:49.294Z"
     }
   ]
 }
