@@ -208,6 +208,14 @@
       "id": "20e1d2ea-8561-4d01-9884-5bceed22c051",
       "createdAt": "2026-11-01T08:21:11.758Z",
       "updatedAt": "2026-11-01T08:21:11.758Z"
+    },
+    {
+      "name": "Propspiral",
+      "location": "Værksted - Kommode - skuffe 3",
+      "category": "VVS",
+      "id": "f337c14f-73e9-4ce3-af77-ae0ab733750f",
+      "createdAt": "2026-12-03T10:05:52.420Z",
+      "updatedAt": "2026-12-03T10:05:52.420Z"
     }
   ]
 }
